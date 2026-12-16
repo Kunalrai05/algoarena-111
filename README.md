@@ -1,6 +1,6 @@
-# AlgoArena Base 111 (Days 1 - 32)
+# AlgoArena Base 111 (Days 1 - 42)
 
-C++ solutions for Days 1 through 32 covering fundamentals, control flow, loops, functions, arrays, and basic structs/classes.
+C++ solutions for Days 1 through 42 covering fundamentals, control flow, loops, functions, arrays, basic structs/classes, and strings.
 
 ## Solutions
 
@@ -36,3 +36,13 @@ C++ solutions for Days 1 through 32 covering fundamentals, control flow, loops, 
 - Day 30: `day30_link_two_nodes.cpp` - Manually Link Two Custom-Type Instances
 - Day 31: `day31_largest_in_array.cpp` - Find the Largest Element in an Array
 - Day 32: `day32_second_largest_in_array.cpp` - Second Largest Element in an Array
+- Day 33: `day33_check_sorted.cpp` - Check if an Array Is Sorted
+- Day 34: `day34_reverse_array.cpp` - Reverse an Array
+- Day 35: `day35_left_rotate_d.cpp` - Left Rotate an Array by D Places
+- Day 36: `day36_max_consecutive_ones.cpp` - Maximum Consecutive Ones
+- Day 37: `day37_two_sum.cpp` - Two Sum
+- Day 38: `day38_intersection_arrays.cpp` - Intersection of Two Arrays
+- Day 39: `day39_union_sorted_arrays.cpp` - Union of Two Sorted Arrays
+- Day 40: `day40_squares_sorted_array.cpp` - Squares of a Sorted Array
+- Day 41: `day41_reverse_string.cpp` - Reverse a String
+- Day 42: `day42_palindrome_string.cpp` - Check if a String Is a Palindrome (Basic)
