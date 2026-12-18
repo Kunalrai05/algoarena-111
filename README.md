@@ -1,6 +1,6 @@
-# AlgoArena Base 111 (Days 1 - 43)
+# AlgoArena Base 111 (Days 1 - 44)
 
-C++ solutions for Days 1 through 43 covering fundamentals, control flow, loops, functions, arrays, basic structs/classes, and strings.
+C++ solutions for Days 1 through 44 covering fundamentals, control flow, loops, functions, arrays, basic structs/classes, and strings.
 
 ## Solutions
 
@@ -47,3 +47,4 @@ C++ solutions for Days 1 through 43 covering fundamentals, control flow, loops, 
 - Day 41: `day41_reverse_string.cpp` - Reverse a String
 - Day 42: `day42_palindrome_string.cpp` - Check if a String Is a Palindrome (Basic)
 - Day 43: `day43_count_char_types.cpp` - Count Vowels, Consonants, Digits, Spaces
+- Day 44: `day44_char_frequency.cpp` - Frequency of Characters in a String
