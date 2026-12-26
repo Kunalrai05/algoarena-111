@@ -1,6 +1,6 @@
-# AlgoArena Base 111 (Days 1 - 46)
+# AlgoArena Base 111 (Days 1 - 47)
 
-C++ solutions for Days 1 through 46 covering fundamentals, control flow, loops, functions, arrays, basic structs/classes, and strings.
+C++ solutions for Days 1 through 47 covering fundamentals, control flow, loops, functions, arrays, basic structs/classes, and strings.
 
 ## Solutions
 
@@ -50,3 +50,4 @@ C++ solutions for Days 1 through 46 covering fundamentals, control flow, loops, 
 - Day 44: `day44_char_frequency.cpp` - Frequency of Characters in a String
 - Day 45: `day45_string_rotation.cpp` - Check if a String Is a Rotation of Another
 - Day 46: `day46_first_non_repeating_char.cpp` - First Non-Repeating Character in a String
+- Day 47: `day47_remove_char.cpp` - Remove All Occurrences of a Given Character
